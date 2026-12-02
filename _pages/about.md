@@ -159,15 +159,15 @@ Hardware-efficient, Sparse, Compact, and Linear Attention</span>
 <!-- - Dec. 2023: Tsinghua University “129” Scholarship -->
 <!-- - Oct. 2022: Comprehensive First-Class Scholarship of Tsinghua University -->
 <!-- - Apr. 2021: Outstanding Graduate of Shaanxi Province -->
-<span style="font-family: 'Cambria', serif;">2026: <strong>Baidu Scholarship</strong> <i>(10 recipients nationwide)</i> (百度奖学金，全国10人)</span>
-
-<span style="font-family: 'Cambria', serif;">2026: <strong>Zhipu Z Scholarship</strong> <i>(10 recipients worldwide)</i> (智谱 Z 奖学金，全球10人)</span>
-
 <span style="font-family: 'Cambria', serif;">Apr. 2026: <a href="https://mp.weixin.qq.com/s/22lB_Ah3wKg8pa0ZSjbG7w" target="_blank" rel="noopener noreferrer"><strong>Zhang Bo Artificial Intelligence Scholarship</strong></a> (张钹人工智能奖学金，2人每年)</span>  
 
 <span style="font-family: 'Cambria', serif;">Jan. 2026: <a href="https://join.qq.com/scholarship.html" target="_blank" rel="noopener noreferrer"><strong>Tencent Project Up Scholarship</strong></a> <i>(15 globally/year)</i> (腾讯青云奖学金，全国15人)</span>       
 
 <span style="font-family: 'Cambria', serif;">Nov. 2025: <a href="https://scholarship.bytedance.com/en/winner/2025" target="_blank" rel="noopener noreferrer"><strong>ByteDance Scholarship</strong></a> <i>(20 globally/year)</i>  (字节跳动奖学金，全国20人)</span>     
+
+<span style="font-family: 'Cambria', serif;">Dec. 2026: <a href="https://scholarship.z.ai/" target="_blank" rel="noopener noreferrer"><strong>Zhipu Z Scholarship</strong></a> <i>(10 recipients worldwide)</i> (智谱 Z 奖学金，全球10人)</span>
+
+<span style="font-family: 'Cambria', serif;">Nov. 2022: <a href="https://scholarship.baidu.com/" target="_blank" rel="noopener noreferrer"><strong>Baidu Scholarship</strong></a> <i>(10 recipients nationwide)</i> (百度奖学金，全国10人)</span>
 
 <span style="font-family: 'Cambria', serif;">May. 2023: <a href="https://www.siebelscholars.com/articles/siebel-scholars-foundation-announces-class-of-2024/" target="_blank" rel="noopener noreferrer"><strong>Siebel Scholars Scholarship</strong></a> <i>(80 globally/year)</i> (西贝尔学者荣誉，全球80人)</span>     
 
