@@ -159,6 +159,10 @@ Hardware-efficient, Sparse, Compact, and Linear Attention</span>
 <!-- - Dec. 2023: Tsinghua University “129” Scholarship -->
 <!-- - Oct. 2022: Comprehensive First-Class Scholarship of Tsinghua University -->
 <!-- - Apr. 2021: Outstanding Graduate of Shaanxi Province -->
+<span style="font-family: 'Cambria', serif;">2026: <strong>Baidu Scholarship</strong> <i>(10 recipients nationwide)</i> (百度奖学金，全国10人)</span>
+
+<span style="font-family: 'Cambria', serif;">2026: <strong>Zhipu Z Scholarship</strong> <i>(10 recipients worldwide)</i> (智谱 Z 奖学金，全球10人)</span>
+
 <span style="font-family: 'Cambria', serif;">Apr. 2026: <a href="https://mp.weixin.qq.com/s/22lB_Ah3wKg8pa0ZSjbG7w" target="_blank" rel="noopener noreferrer"><strong>Zhang Bo Artificial Intelligence Scholarship</strong></a> (张钹人工智能奖学金，2人每年)</span>  
 
 <span style="font-family: 'Cambria', serif;">Jan. 2026: <a href="https://join.qq.com/scholarship.html" target="_blank" rel="noopener noreferrer"><strong>Tencent Project Up Scholarship</strong></a> <i>(15 globally/year)</i> (腾讯青云奖学金，全国15人)</span>       
