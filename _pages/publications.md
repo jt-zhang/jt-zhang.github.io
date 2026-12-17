@@ -8,6 +8,12 @@ author_profile: true
 <span style="font-size:15px;">(**\*** equal contributions, **#** the corresponding author.)  </span>
 
 ---
+**<span style="background-color: #808080; color: white; padding: 0.81px 7px; border-radius: 15px; display: inline-block; font-weight: bold; font-size: 14px; margin-right: 3px;">Preprint</span>** <span style="font-family: 'Helvetica', serif; font-weight: bold;">Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming</span><br />
+<span style="font-family: 'Cambria', serif;"><strong><u>Jintao Zhang</u></strong>, Kai Jiang, Jintao Chen, Deyuan Liu, Yaole Wang, Xu Wang, Jungang Li, Zinan Guo, Qi Jia, Kunyan Dai, ..., Fan Bao, Jianfei Chen, Jun Zhu</span><br />
+| <i class="fa fa-file-pdf"></i> <a href="https://arxiv.org/pdf/2612.05429">paper</a>
+| <i class="fa fa-github"></i> <a href="https://github.com/shengshu-ai/Vidu-S3"><img src="https://img.shields.io/github/stars/shengshu-ai/Vidu-S3.svg" alt="GitHub stars" style="vertical-align: middle;"></a> |
+
+---
 **<span style="background-color: #808080; color: white; padding: 0.81px 7px; border-radius: 15px; display: inline-block; font-weight: bold; font-size: 14px; margin-right: 3px;">Preprint</span>** <span style="font-family: 'Helvetica', serif; font-weight: bold;">Vidu S2: Real-Time Interactive, Editable, and Spatial Video Generation</span>  
 <span style="font-family: 'Cambria', serif;"><strong><u>Jintao Zhang</u></strong>, Kai Jiang, Jintao Chen, Xu Wang, Deyuan Liu, Jungang Li, Dechuang Chen, Ming Lin, Jingjiang Zhou, Haopeng Jin, ..., Fan Bao, Jianfei Chen, Jun Zhu</span>  
 | <i class="fa fa-file-pdf"></i> <a href="https://arxiv.org/pdf/2609.11638">paper</a>

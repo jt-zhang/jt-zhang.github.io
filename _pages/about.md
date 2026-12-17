@@ -45,6 +45,12 @@ redirect_from:
 
 ## Selected Publications
 
+**<span style="background-color: #808080; color: white; padding: 0.81px 7px; border-radius: 15px; display: inline-block; font-weight: bold; font-size: 14px; margin-right: 3px;">Preprint</span>** <span style="font-family: 'Helvetica', serif; font-weight: bold;">Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming</span><br />
+<span style="font-family: 'Cambria', serif;"><strong><u>Jintao Zhang</u></strong>, Kai Jiang, Jintao Chen, Deyuan Liu, Yaole Wang, Xu Wang, Jungang Li, Zinan Guo, Qi Jia, Kunyan Dai, ..., Fan Bao, Jianfei Chen, Jun Zhu</span><br />
+| <i class="fa fa-file-pdf"></i> <a href="https://arxiv.org/pdf/2612.05429">paper</a>
+| <i class="fa fa-github"></i> <a href="https://github.com/shengshu-ai/Vidu-S3"><img src="https://img.shields.io/github/stars/shengshu-ai/Vidu-S3.svg" alt="GitHub stars" style="vertical-align: middle;"></a> |
+
+---
 **<span style="background-color: #808080; color: white; padding: 0.81px 7px; border-radius: 15px; display: inline-block; font-weight: bold; font-size: 14px; margin-right: 3px;">Preprint</span>** <span style="font-family: 'Helvetica', serif; font-weight: bold;">Vidu S2: Real-Time Interactive, Editable, and Spatial Video Generation</span>  
 <span style="font-family: 'Cambria', serif;"><strong><u>Jintao Zhang</u></strong>, Kai Jiang, Jintao Chen, Xu Wang, Deyuan Liu, Jungang Li, Dechuang Chen, Ming Lin, Jingjiang Zhou, Haopeng Jin, ..., Fan Bao, Jianfei Chen, Jun Zhu</span>  
 | <i class="fa fa-file-pdf"></i> <a href="https://arxiv.org/pdf/2609.11638">paper</a>
@@ -159,6 +165,8 @@ Hardware-efficient, Sparse, Compact, and Linear Attention</span>
 <!-- - Dec. 2023: Tsinghua University “129” Scholarship -->
 <!-- - Oct. 2022: Comprehensive First-Class Scholarship of Tsinghua University -->
 <!-- - Apr. 2021: Outstanding Graduate of Shaanxi Province -->
+<span style="font-family: 'Cambria', serif;">Dec. 2026: <a href="https://www.tsinghua.edu.cn/yjsgzb/info/1027/1835.htm" target="_blank" rel="noopener noreferrer"><strong>Tsinghua University Special Scholarship (Graduate)</strong></a> <i>(10 university-wide/year)</i> (清华大学特等奖学金，全校10人)</span>
+
 <span style="font-family: 'Cambria', serif;">Apr. 2026: <a href="https://mp.weixin.qq.com/s/22lB_Ah3wKg8pa0ZSjbG7w" target="_blank" rel="noopener noreferrer"><strong>Zhang Bo Artificial Intelligence Scholarship</strong></a> (张钹人工智能奖学金，2人每年)</span>  
 
 <span style="font-family: 'Cambria', serif;">Jan. 2026: <a href="https://join.qq.com/scholarship.html" target="_blank" rel="noopener noreferrer"><strong>Tencent Project Up Scholarship</strong></a> <i>(15 globally/year)</i> (腾讯青云奖学金，全国15人)</span>       
