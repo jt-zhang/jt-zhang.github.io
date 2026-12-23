@@ -1,0 +1,115 @@
+---
+---
+
+/*
+ *    Minimal Mistakes Jekyll Theme
+ *
+ *  - Michael Rose
+ *  - mademistakes.com
+ *  - https://twitter.com/mmistakes
+ *
+*/
+
+@import "vendor/breakpoint/breakpoint"; // media query mixins
+@import "variables";
+@import "mixins";
+@import "vendor/susy/susy";
+
+@import "reset";
+@import "base";
+
+@import "utilities";
+@import "animations";
+@import "tables";
+@import "buttons";
+@import "notices";
+@import "masthead";
+@import "navigation";
+@import "footer";
+@import "syntax";
+
+@import "forms";
+
+@import "page";
+@import "archive";
+@import "sidebar";
+
+@import "vendor/font-awesome/fontawesome";
+@import "vendor/font-awesome/solid";
+@import "vendor/font-awesome/brands";
+@import "vendor/magnific-popup/magnific-popup";
+@import "print";
+
+// Conference badges
+.conference-badge {
+    display: inline-block;
+    padding: 1px 7px;
+    margin-right: 3px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    font-weight: bold;
+    color: white;
+    
+    &.neural{ background-color: #e35252; } // NeurIPS - Red
+    &.icml{ background-color: #4483b8; }  // ICML - Blue
+    &.iclr{ background-color: #ff6347; }   // ICLR - Tomato
+    &.icde{ background-color: #6c8e23; }  // ICDE - Green
+    &.sigmod{ background-color: #9b59b6; } // SIGMOD - Purple
+    &.tkde{ background-color: #f39c12; }  // TKDE - Orange
+    &.vldb{ background-color: #3498db; }   // VLDB - Light Blue
+    &.arxiv{ background-color: #27ae60; }  // Arxiv - Green
+    &.icmlw{ background-color: #95a5a6; } // ICML Workshop - Gray
+}
+
+// Links with icons
+.paper-links a {
+    margin-right: 10px;
+    
+    &:before {
+        content: "";
+        display: inline-block;
+        width: 18px;
+        height: 18px;
+        margin-right: 4px;
+        vertical-align: middle;
+    }
+    
+    &.paper-link:before {
+        content: "📄";
+    }
+    
+    &.code-link:before {
+        content: "⭐";
+    }
+}
+
+// Align inline "pill" tags (rendered via inline <span style="...border-radius:15px; display:inline-block;...">)
+// with the following paper titles. We can't rely on classes, so target by style hints.
+span[style*="border-radius: 15px"][style*="display: inline-block"] {
+  vertical-align: middle;      // align center with adjacent text
+  line-height: 1.25;           // a bit taller
+  position: relative;          // fine-tune to counter baseline variance across fonts
+  top: -2.5px;                   // further nudge up for optical alignment
+  padding-top: 2px !important; // ensure visual height regardless of inline padding
+  padding-bottom: 2px !important;
+  font-size: 15px !important;  // bump pill font size one step
+}
+
+// Ensure all "paper" text links (immediately after the PDF icon) are blue across pages
+i.fa-file-pdf + a,
+i.fa-file-pdf + a:visited {
+  color: #2a7ae2;
+}
+
+/* Enlarge GitHub stars badge by 25% and keep vertically centered */
+i.fa-github + a {
+    display: inline-block;
+    padding-right: 2.6ch;  /* reserve space so the trailing | won't be overlapped */
+    vertical-align: middle;
+}
+i.fa-github + a img {
+    display: inline-block;
+    transform: translateY(-1.8px) scale(1.25);
+    transform-origin: left center;
+    vertical-align: middle;
+}
